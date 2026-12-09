@@ -1,0 +1,2 @@
+# THIS IS THE LINK TO THE VIDEO PLAYLIST ON YOUTUBE FOR VIDEO LOVERS:
+https://youtube.com/playlist?list=PLlRFEj9H3Oj7Bp8-DfGpfAfDBiblRfl5p&si=Du6mIcSZbmWjN8j3
